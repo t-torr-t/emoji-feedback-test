@@ -96,7 +96,6 @@ app.post("/api/feedback", (req, res) => {
       }
     });
 
-  console.log("Saved to Supabase:", data);
 	
 
   feedbackData.push({ emoji, office, timestamp });
