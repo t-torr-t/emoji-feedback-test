@@ -7,7 +7,7 @@ function MyResultsPage() {
 
   useEffect(() => {
     //fetch("https://your-backend.onrender.com/api/db-stats")
-    fetch("https://emoji-feedback.onrender.com/api/db-stats")
+    fetch("https://emoji-feedback-test.onrender.com/api/db-stats")
       .then((res) => res.json())
       .then((data) => {
         if (data[office]) {

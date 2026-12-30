@@ -31,9 +31,9 @@ function SurveyPage() {
     setSubmitted(true);
 		
 		//Para ejecutar backend en localhost
-    //fetch("http://localhost:5000/api/feedback", {
+    //fetch("https://emoji-feedback-test.onrender.com/api/feedback", {
 		//Para ejecutar backend en RENDER 
-		fetch("https://emoji-feedback.onrender.com/api/feedback", {
+		fetch("https://emoji-feedback-test.onrender.com/api/feedback", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

@@ -9,7 +9,7 @@ function ResultsPage() {
 
   useEffect(() => {
     //fetch("https://your-backend.onrender.com/api/emoji-stats")
-    fetch("https://emoji-feedback.onrender.com/api/emoji-stats")
+    fetch("https://emoji-feedback-test.onrender.com/api/emoji-stats")
       .then((res) => res.json())
       .then((data) => setStats(data));
   }, []);
@@ -40,8 +40,8 @@ function ResultsPage() {
   const [stats, setStats] = useState(null);
 
   useEffect(() => {
-    //fetch("https://emoji-feedback.onrender.com/api/emoji-stats")
-    fetch("https://emoji-feedback.onrender.com/api/db-stats")
+    //fetch("https://emoji-feedback-test.onrender.com/api/emoji-stats")
+    fetch("https://emoji-feedback-test.onrender.com/api/db-stats")
       .then((res) => res.json())
       .then((data) => setStats(data))
       .catch((err) => {
